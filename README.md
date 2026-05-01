@@ -1,8 +1,5 @@
 # D-Optimal Data Selection for Sample-Efficient Learning
 
-**MSML 604: Introduction to Optimization — Spring 2026**
-University of Maryland, College Park
-
 [![Overleaf Report](https://img.shields.io/badge/Overleaf-Report-brightgreen)](https://www.overleaf.com/project/69d076869b2a895f474657aa)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-MSML604-blue)](https://github.com/AmeyHengle/MSML604)
 
