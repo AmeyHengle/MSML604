@@ -1,0 +1,135 @@
+<svg width="700" viewBox="0 0 700 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Random sampling vs D-optimal selection in embedding space">
+<style>
+  .th { font: 500 14px system-ui, sans-serif; }
+  .ts { font: 400 12px system-ui, sans-serif; }
+</style>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M2 1L8 5L2 9" fill="none" stroke="#888780" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<!-- ── LEFT PANEL: Random ── -->
+<rect x="20" y="18" width="295" height="278" rx="10" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8"/>
+<text class="th" x="167" y="38" text-anchor="middle" dominant-baseline="central" fill="#633806">Random sampling</text>
+
+<!-- Cluster blobs left -->
+<ellipse cx="165" cy="162" rx="52" ry="40" fill="#B5D4F4" stroke="#378ADD" stroke-width="0.5" opacity="0.7"/>
+<ellipse cx="208" cy="132" rx="44" ry="34" fill="#FAC775" stroke="#BA7517" stroke-width="0.5" opacity="0.7"/>
+<ellipse cx="96"  cy="215" rx="36" ry="26" fill="#CECBF6" stroke="#534AB7" stroke-width="0.5" opacity="0.7"/>
+<ellipse cx="100" cy="150" rx="30" ry="24" fill="#D3D1C7" stroke="#5F5E5A" stroke-width="0.5" opacity="0.7"/>
+<ellipse cx="214" cy="222" rx="38" ry="26" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.5" opacity="0.7"/>
+
+<!-- Cluster labels left -->
+<text class="ts" x="165" y="165" text-anchor="middle" dominant-baseline="central" fill="#0C447C">comp</text>
+<text class="ts" x="210" y="135" text-anchor="middle" dominant-baseline="central" fill="#633806">talk</text>
+<text class="ts" x="96"  y="218" text-anchor="middle" dominant-baseline="central" fill="#26215C">sci</text>
+<text class="ts" x="100" y="153" text-anchor="middle" dominant-baseline="central" fill="#444441">misc</text>
+<text class="ts" x="214" y="225" text-anchor="middle" dominant-baseline="central" fill="#085041">rec</text>
+
+<!-- Pool dots left -->
+<circle cx="148" cy="150" r="3" fill="#B4B2A9"/>
+<circle cx="170" cy="157" r="3" fill="#B4B2A9"/>
+<circle cx="158" cy="172" r="3" fill="#B4B2A9"/>
+<circle cx="182" cy="162" r="3" fill="#B4B2A9"/>
+<circle cx="155" cy="180" r="3" fill="#B4B2A9"/>
+<circle cx="175" cy="144" r="3" fill="#B4B2A9"/>
+<circle cx="190" cy="140" r="3" fill="#B4B2A9"/>
+<circle cx="205" cy="122" r="3" fill="#B4B2A9"/>
+<circle cx="220" cy="132" r="3" fill="#B4B2A9"/>
+<circle cx="215" cy="147" r="3" fill="#B4B2A9"/>
+<circle cx="200" cy="150" r="3" fill="#B4B2A9"/>
+<circle cx="88"  cy="207" r="3" fill="#B4B2A9"/>
+<circle cx="100" cy="220" r="3" fill="#B4B2A9"/>
+<circle cx="108" cy="212" r="3" fill="#B4B2A9"/>
+<circle cx="90"  cy="142" r="3" fill="#B4B2A9"/>
+<circle cx="108" cy="157" r="3" fill="#B4B2A9"/>
+<circle cx="205" cy="214" r="3" fill="#B4B2A9"/>
+<circle cx="220" cy="228" r="3" fill="#B4B2A9"/>
+<circle cx="228" cy="218" r="3" fill="#B4B2A9"/>
+<circle cx="212" cy="235" r="3" fill="#B4B2A9"/>
+<circle cx="55"  cy="175" r="3" fill="#B4B2A9"/>
+<circle cx="252" cy="172" r="3" fill="#B4B2A9"/>
+<circle cx="165" cy="258" r="3" fill="#B4B2A9"/>
+<circle cx="128" cy="96"  r="3" fill="#B4B2A9"/>
+
+<!-- Random SELECTED: 7 from comp+talk overlap (orange halos) -->
+<circle cx="170" cy="157" r="9" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+<circle cx="182" cy="162" r="9" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+<circle cx="175" cy="144" r="9" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+<circle cx="190" cy="140" r="9" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+<circle cx="200" cy="150" r="9" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+<circle cx="205" cy="122" r="9" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+<circle cx="215" cy="147" r="9" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+
+<!-- Left annotation -->
+<rect x="27" y="266" width="281" height="22" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+<text class="ts" x="167" y="279" text-anchor="middle" dominant-baseline="central" fill="#633806">7 of 7 selected in comp+talk overlap — redundant</text>
+
+<!-- ── CENTER divider ── -->
+<line x1="350" y1="28" x2="350" y2="288" stroke="#D3D1C7" stroke-width="0.5" stroke-dasharray="4,3"/>
+<text class="ts" x="350" y="158" text-anchor="middle" dominant-baseline="central" fill="#888780">vs</text>
+
+<!-- ── RIGHT PANEL: D-optimal ── -->
+<rect x="385" y="18" width="295" height="278" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+<text class="th" x="532" y="38" text-anchor="middle" dominant-baseline="central" fill="#26215C">D-optimal selection</text>
+
+<!-- Cluster blobs right (x + 365) -->
+<ellipse cx="530" cy="162" rx="52" ry="40" fill="#B5D4F4" stroke="#378ADD" stroke-width="0.5" opacity="0.7"/>
+<ellipse cx="573" cy="132" rx="44" ry="34" fill="#FAC775" stroke="#BA7517" stroke-width="0.5" opacity="0.7"/>
+<ellipse cx="461" cy="215" rx="36" ry="26" fill="#CECBF6" stroke="#534AB7" stroke-width="0.5" opacity="0.7"/>
+<ellipse cx="465" cy="150" rx="30" ry="24" fill="#D3D1C7" stroke="#5F5E5A" stroke-width="0.5" opacity="0.7"/>
+<ellipse cx="579" cy="222" rx="38" ry="26" fill="#9FE1CB" stroke="#0F6E56" stroke-width="0.5" opacity="0.7"/>
+
+<!-- Cluster labels right -->
+<text class="ts" x="530" y="165" text-anchor="middle" dominant-baseline="central" fill="#0C447C">comp</text>
+<text class="ts" x="575" y="135" text-anchor="middle" dominant-baseline="central" fill="#633806">talk</text>
+<text class="ts" x="461" y="218" text-anchor="middle" dominant-baseline="central" fill="#26215C">sci</text>
+<text class="ts" x="465" y="153" text-anchor="middle" dominant-baseline="central" fill="#444441">misc</text>
+<text class="ts" x="579" y="225" text-anchor="middle" dominant-baseline="central" fill="#085041">rec</text>
+
+<!-- Pool dots right (same + 365 to x) -->
+<circle cx="513" cy="150" r="3" fill="#B4B2A9"/>
+<circle cx="535" cy="157" r="3" fill="#B4B2A9"/>
+<circle cx="523" cy="172" r="3" fill="#B4B2A9"/>
+<circle cx="547" cy="162" r="3" fill="#B4B2A9"/>
+<circle cx="520" cy="180" r="3" fill="#B4B2A9"/>
+<circle cx="540" cy="144" r="3" fill="#B4B2A9"/>
+<circle cx="555" cy="140" r="3" fill="#B4B2A9"/>
+<circle cx="570" cy="122" r="3" fill="#B4B2A9"/>
+<circle cx="585" cy="132" r="3" fill="#B4B2A9"/>
+<circle cx="580" cy="147" r="3" fill="#B4B2A9"/>
+<circle cx="565" cy="150" r="3" fill="#B4B2A9"/>
+<circle cx="453" cy="207" r="3" fill="#B4B2A9"/>
+<circle cx="465" cy="220" r="3" fill="#B4B2A9"/>
+<circle cx="473" cy="212" r="3" fill="#B4B2A9"/>
+<circle cx="455" cy="142" r="3" fill="#B4B2A9"/>
+<circle cx="473" cy="157" r="3" fill="#B4B2A9"/>
+<circle cx="570" cy="214" r="3" fill="#B4B2A9"/>
+<circle cx="585" cy="228" r="3" fill="#B4B2A9"/>
+<circle cx="593" cy="218" r="3" fill="#B4B2A9"/>
+<circle cx="577" cy="235" r="3" fill="#B4B2A9"/>
+<circle cx="420" cy="175" r="3" fill="#B4B2A9"/>
+<circle cx="617" cy="172" r="3" fill="#B4B2A9"/>
+<circle cx="530" cy="258" r="3" fill="#B4B2A9"/>
+<circle cx="493" cy="96"  r="3" fill="#B4B2A9"/>
+
+<!-- D-optimal SELECTED: 7 across all regions (purple halos) -->
+<circle cx="523" cy="172" r="9" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="585" cy="132" r="9" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="453" cy="207" r="9" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="455" cy="142" r="9" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="593" cy="218" r="9" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="420" cy="175" r="9" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<circle cx="530" cy="258" r="9" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+
+<!-- Right annotation -->
+<rect x="392" y="266" width="281" height="22" rx="4" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+<text class="ts" x="532" y="279" text-anchor="middle" dominant-baseline="central" fill="#26215C">7 selected span all 5 topic regions — diverse</text>
+
+<!-- Legend -->
+<circle cx="130" cy="320" r="6" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+<text class="ts" x="143" y="322" dominant-baseline="central" fill="#888780">randomly selected (wasted on redundant cluster)</text>
+<circle cx="408" cy="320" r="6" fill="none" stroke="#534AB7" stroke-width="2.5"/>
+<text class="ts" x="421" y="322" dominant-baseline="central" fill="#888780">D-optimal selected (maximally diverse)</text>
+</svg>

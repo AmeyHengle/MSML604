@@ -1,6 +1,7 @@
 # D-Optimal Data Selection for Sample-Efficient Learning
 
-**MSML604 Project**
+**MSML 604: Introduction to Optimization — Spring 2026**
+University of Maryland, College Park
 
 [![Overleaf Report](https://img.shields.io/badge/Overleaf-Report-brightgreen)](https://www.overleaf.com/project/69d076869b2a895f474657aa)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-MSML604-blue)](https://github.com/AmeyHengle/MSML604)
@@ -31,6 +32,25 @@ This project is motivated by a practical challenge in large language model train
 
 D-optimality formalises this intuition: documents with nearly identical embedding vectors contribute almost zero new information to the FIM, and the solver naturally down-weights them. The result is a selection that is **provably maximally diverse** in the geometric sense, without requiring any task-specific label signal during selection.
 
+
+
+
+## Method
+
+We formalise corpus subset selection as a **D-optimal convex optimisation** problem. Each document is encoded into a dense semantic embedding using a pretrained sentence encoder, reduced via PCA, and standardised. We then solve the convex program:
+
+```
+minimise    -log det ( X^T diag(w) X )
+subject to  sum(w) = 1,   w_i >= 0
+```
+
+Selection is entirely **label-agnostic**: class labels are hidden from the solver and revealed only at evaluation time. The diagram below shows the full pipeline.
+
+![D-optimal selection pipeline](assets/pipeline.svg)
+
+The key advantage of D-optimal selection over random sampling is geometric diversity. Random sampling reflects the pool distribution and wastes the labeling budget on redundant, overlapping topic clusters. D-optimal selection detects this redundancy through the Fisher Information Matrix and selects documents that collectively span as many semantic directions as possible.
+
+![Random vs D-optimal in embedding space](assets/comparison.svg)
 
 
 ## Dataset: 20 Newsgroups
