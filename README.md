@@ -4,6 +4,12 @@
 [![GitHub Repo](https://img.shields.io/badge/GitHub-MSML604-blue)](https://github.com/AmeyHengle/MSML604)
 
 
+## Contributors
+
+- Amey Hengle  
+- Monark Dixit  
+- Anoushka Anand 
+
 
 ## Problem Statement
 
